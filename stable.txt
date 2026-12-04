@@ -1,4 +1,4 @@
-macos=1.3.58
-windows=1.3.58
+macos=1.3.59
+windows=1.3.59
 engine=5
 engine_tag=engine-V1.0.4.20261203.1822
